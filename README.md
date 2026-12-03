@@ -32,13 +32,7 @@ I'm passionate about technology, creativity, learning new things, and exploring 
 
 📊 GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=almamunsomrat&show_icons=true&theme=tokyonight" />
-</p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=almamunsomrat&theme=tokyonight" />
-</p>
 
 ✨ Personal Motto
 Keep learning, keep growing, and keep creating something meaningful.
