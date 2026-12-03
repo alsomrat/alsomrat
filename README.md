@@ -1,4 +1,4 @@
-Hi there, I'm Almamun Somrat! 👋
+Hi there, I'm Al Mamun Somrat! 👋
 🚀 Welcome to My GitHub Profile
 
 I'm passionate about technology, creativity, learning new things, and exploring the digital world.
