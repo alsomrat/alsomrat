@@ -10,7 +10,7 @@ I'm passionate about technology, creativity, learning new things, and exploring 
 📘 Facebook: Connect with me
 📧 Email: almamunrzs669@gmail.com
 📱 WhatsApp: +8801308214992
-🌍 Connect With Me
+
 
 <p align="left">
 <a href="mailto:almamunrzs669@gmail.com">
